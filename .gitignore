@@ -1,0 +1,14 @@
+/comp_data/
+/kaggle_aas/
+/HANDOFF.md
+
+.kaggle/
+kaggle.json
+.env
+.env.*
+cookies.txt
+
+kaggle-agent/
+kaggle-agent.*
+kaggle-agent-*.yml
+kaggle-agent-*.yaml
